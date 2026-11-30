@@ -18,7 +18,7 @@ Most of the tools and blog posts here exist because a bug in a Commerce Cloud sa
 
 If something I made saved you an afternoon in Business Manager, you can return the favour:
 
-[![Buy Me A Coffee](https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png)](https://buymeacoffee.com/taurgis)
+<a href="https://buymeacoffee.com/taurgis"><img src="https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png" alt="Buy Me A Coffee" width="150"></a>
 
 What your coffee pays for:
 
