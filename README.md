@@ -8,7 +8,7 @@ I write [The Rhino Inquisitor](https://www.rhino-inquisitor.com), a blog about S
 
 I contribute to open-source projects, and lately I've been building Claude skills that take over the dull parts of my job: generating SFCC import XML, finding the right menu in Business Manager, and making AI-written text sound less like AI wrote it. Yes, I see the irony. For everything else there are Python and bash scripts that fill in spreadsheets, Word files and slide decks so I don't have to.
 
-A lot of my evenings go to the Salesforce community. I lead the Commerce Cloud Benelux community group, teach ARC300 (the B2C Commerce Architect course) and I'm a Salesforce MVP. I was also the first Belgian to receive the Golden Hoodie.
+A lot of my evenings go to the Salesforce community. I'm a Salesforce MVP, I speak at community events and I share whatever I've learned on the blog. I was also the first Belgian to receive the Golden Hoodie.
 
 Away from the keyboard, I help run our local amateur theatre group.
 
